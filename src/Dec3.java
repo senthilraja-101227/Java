@@ -40,3 +40,4 @@ class nonstatic1{
         sc.display();
     }
 }
+
